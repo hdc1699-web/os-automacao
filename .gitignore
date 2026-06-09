@@ -1,0 +1,5 @@
+.env
+n8n_data/
+dify_data/
+postgres_data/
+*.log
